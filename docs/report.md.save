@@ -24,18 +24,11 @@ Addresses are from the documentation range 192.0.2.0/24.
 - Consider encrypted DNS where appropriate.
 
 ## What I learned
-(Write this in your own words.)
+- I learned how to capture live traffic with tcpdump and analyze it in Wireshark.
+- Display filters such as arp, icmp, dns and http make it easy to find specific packets.
+- ARP finds the MAC address of a device before IP traffic can be sent to it on a local network.
+- TCP opens a connection with a three-way handshake (SYN, SYN-ACK, ACK), while DNS here used UDP with no handshake.
+- HTTP and DNS were readable in plain text, which shows why encryption such as HTTPS matters.
+- Capturing in an isolated lab let me share the .pcap without exposing my real network details.
 EOF
 
-cat > README.md <<'EOF'
-# Task 5: Network Traffic Capture and Analysis with Wireshark
-
-I captured traffic in an isolated lab and identified ARP, ICMP, DNS, TCP and HTTP.
-
-- `scripts/lab_capture.sh`: builds the lab and captures traffic
-- `captures/task5.pcap`: lab traffic only
-- `screenshots/`: Wireshark views
-- `docs/report.md`: findings
-
-Run with `sudo bash scripts/lab_capture.sh`. Use only on systems you are authorized to test.
-EOF
