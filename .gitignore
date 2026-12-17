@@ -1,0 +1,10 @@
+*.pcap
+*.pcapng
+!captures/task5.pcap
+*.log
+.env
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+*.swp
